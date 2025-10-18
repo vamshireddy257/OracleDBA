@@ -87,3 +87,5 @@ INSERT INTO SALGRADE VALUES (5,3001,9999);
 ---------
 
 COMMIT;
+
+conn / as sysdba
